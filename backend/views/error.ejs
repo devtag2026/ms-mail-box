@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Error</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f8d7da;
+      color: #721c24;
+      padding: 40px;
+    }
+    .box {
+      background: #fff;
+      border: 1px solid #f5c6cb;
+      padding: 25px;
+      max-width: 500px;
+      margin: auto;
+      border-radius: 6px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 0;
+      color: #721c24;
+    }
+    .msg {
+      white-space: pre-wrap;
+      background: #f9e2e4;
+      padding: 10px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>⚠ Authentication Error</h2>
+    <p>Something went wrong while processing the authentication:</p>
+
+    <div class="msg"><%= message %></div>
+
+    <p style="margin-top:20px;">
+      You can close this window and try again.
+    </p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+alpha
+bravo
+charlie
+echo
+delta
+sigma
+lambda
+orion
+nova
+zenith
+apex
+titan
+quantum

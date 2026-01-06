@@ -1,0 +1,5 @@
+Important update regarding your account
+Quick question about your organization ${recipientDomain}
+Following up regarding ${recipientOrg}
+A small request for your team at ${recipientDomainPart}
+Checking in — please review

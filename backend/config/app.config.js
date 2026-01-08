@@ -14,6 +14,6 @@ module.exports = {
     client_id: process.env.MICROSOFT_CLIENT_ID,
     client_secret: process.env.MICROSOFT_CLIENT_SECRET,
     // Use Railway URL in production, localhost for development
-    redirect_uri: process.env.NODE_ENV === "development" ? RAILWAY_REDIRECT_URI : LOCAL_REDIRECT_URI,
+    redirect_uri: process.env.NODE_ENV === "development" ? LOCAL_REDIRECT_URI: RAILWAY_REDIRECT_URI
   },
 };

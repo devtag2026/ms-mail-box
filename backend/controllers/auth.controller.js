@@ -223,7 +223,7 @@ const handleRedirect = async (req, res) => {
     console.log("OAuth flow completed successfully for:", userEmail);
 
     // Redirect to frontend
-    return res.redirect(`${process.env.FRONTEND_URL}/`);
+    return res.redirect("/");
 
   } catch (error) {
     console.error("Token exchange failed:", error);
